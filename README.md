@@ -1,4 +1,4 @@
-# GDG-DevFest-App-Hackathon
+# cde
 Read it in other languages: [O'zbek](./README.uz.md), [Русский](./README.ru.md)
 
 ## Description
@@ -36,7 +36,7 @@ Judging will be based on three main areas. For each area, each submission can re
 3. Fork this folder
 4. Send a pull request with your Full Name, and Github URL under the comments. For Example:
 Full Name: Nuruddin
-Repo URL: https://github.com/gdgtashkent/GDG-DevFest-App-Hackathon/
+Repo URL: https://github.com/gdgtashkent/cde/
 
 
 # **Who can apply** 📝
