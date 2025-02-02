@@ -1,4 +1,4 @@
-# gmlv
+# smartdsl
 Read it in other languages: [O'zbek](./README.uz.md), [Русский](./README.ru.md)
 
 ## Description
